@@ -1,0 +1,54 @@
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Uploaded user files
+uploads/
+uploaded_files/
+
+# Generated reports / PDFs
+*.pdf
+
+# Local model / embedding / vector cache
+.cache/
+huggingface/
+faiss_index/
+*.faiss
+*.pkl
+
+# Optional generated corpus
+# Uncomment if you want corpus.jsonl to be rebuilt locally instead of stored in Git
+# data/corpus.jsonl
